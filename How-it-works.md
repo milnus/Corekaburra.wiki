@@ -48,11 +48,11 @@ In the above example there are 3 genes inserted in between core-core pair y-b in
 
 ## Looking for core gene segments
 
-Another type of genomic change that can be difficult to detect in pangenome outputs are genomic rearrangements. Corekaburra allow users to look for these by identifying segments of core genes that are stable across genomes. A segments is ≥3 core genes that are found to pair in all possible genomes where they co-occur.  
+Another type of genomic change that can be difficult to detect in pangenome outputs are genomic rearrangements. Corekaburra allow users to look for these by identifying segments of core genes that are 'stable' across genomes. A segments is ≥2 core genes that are found to pair in all possible genomes where they co-occur.  
 to identify segments Corekaburra:  
 
 1.  Builds a graph with core genes as nodes and edges between nodes weighted by the number of times core genes are found in a pair together.  
-2.  Identifies all core genes that are connected to >2 other core genes across all genomes (multi connected genes)
+2.  Identifies all core genes that are connected to >2 other core genes (not counting seqeunce breaks) across all genomes (multi connected genes)
 3.  Searches all paths between multi connected genes that does not hold a third multi connected gene. (segment)
 
 These segments are 'stable' (not broken by rearrangements or genes that move to other parts of the genome) and can therefor be used to examine rearrangements.  
@@ -79,5 +79,9 @@ This information can be usefull in some cases, where seqeunce breaks are induced
 # genome 2 a-b-P-H-A-G-E-c-d
 # genome 3 a-b-P-     -E-c-d
 
+One thing to note about seqeunce break and their reporting is the ordering of the pair the include a sequence break. Normally names of core genes in a pair are sorted to construct the name of the pair. This is not the case for seqeunce breaks. This makes it so that a core gene, _X_ can be in pairs named seqeunce_break-_X_ and _X_-seqeunce_break. This does not mean that these pairs are different, but only that _X_ was found to be one either one end or the other in seperate genomes. 
+This decision makes it so that you can not have the 'same' core-pair twice in a genome, in the event of a single core gene on a conting, which would result in two pairs with the same name (sequence_break-_X_) in the same genome. 
+
 ## reporting and outputs
+*** remember to mention the sorting of core gene names in a pair ***
 See (Output)[] section of wiki
