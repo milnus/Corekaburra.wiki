@@ -14,8 +14,8 @@ Corekaburra is written in Python 3.9, and can be installed via pip and conda. A 
 ```pip install corekaburra```
 
 ## building a Conda environment from scratch
-```conda create -n Corekaburra python==3.9```
-```conda activate Corekaburra```
+```conda create -n Corekaburra python==3.9```  
+```conda activate Corekaburra```  
 ```pip install corekaburra```
 
 ## Conda install
@@ -23,6 +23,13 @@ Corekaburra is written in Python 3.9, and can be installed via pip and conda. A 
 
 ## Docker
 See the (Wiki for more information)[https://github.com/milnus/Corekaburra/wiki/Docker.md]
+
+## Dependencies:
+```python==3.9```
+### Python packages:
+```networkx```  
+```gffutils```  
+```numpy```
 
 # Help
 ```
@@ -66,7 +73,7 @@ Other arguments:
 Input Gff files must be included in the pan-genome gene_presence_absence.csv-style file.  
 The Gffs are also required to contain a ```##FASTA``` dividing the file into annotations at the top and the Fasta genome in the bottom of the file.  
 All coding sequences (CDS) annotated in the GFF must also carry an ```ID``` and a ```locus_tag```.  
-*** Input Gffs can be gzipped ***
+**Input Gffs can be gzip compressed**
 
 ## Pan-genome folder
 This is the output folder from a Roary or Panaroo run, or a folder that at minimum contains the gene_presence_absence.csv from Roary or the gene_presence_absence_roary.csv from Panaroo.
@@ -108,10 +115,6 @@ The file ```core_segments.csv``` containg all segments of minimum two core genes
 
 ## Core-less contigs
 ```core_segments.csv``` gives all contigs identified in genomes (Gff) that does not contain a core gene cluster, but only accessory genes. Each contig is given by contig name, its Gff file, and number of low- and intermediate frequency genes found on the contig. 
-
-## Corrected Gffs
-A folder containing Gff files that have been corrected by annotating the genes refound by Panaroo. This folder is only expected when a pan-genome from Panaroo is provided, and the ```-a``` or ```-d``` arguments are not given as inputs.  
-**Notice this will duplicate your Gff files, meaning that ```-a``` or ```-d``` arguments should be used to avoid this, when dealing with memory issues or large datasets**
 
 # For more info
 For more into on Corekaburra, its workings, inputs, outputs and more see the (wiki)[https://github.com/milnus/Corekaburra/wiki]

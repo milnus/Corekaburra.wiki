@@ -26,10 +26,26 @@ complete_genome_4.gff
 complete_genome_5
 ```
 
+### Core percentage and low_frequency percentage.
+## TODO
 
 ## Outputs
 ### core_pair_summary.csv
+This file is a go-to file in terms of getting a glance of the results. It contains an overview of all core pairs identified accross the pan-genome. It is reported how often: a pair occurs, each core gene occur, and the core gene co-occur in a genome. Basepairs and accessory genes between core genes in a pair is reported with minimum, maximum, mean and median values. 
+
+This output lets the user quickly sort core pairs by base pairs and accessory genes between core pairs, and is often a good point to start a [down-stream analysis]().
+
 ### low_frequency_gene_placement.tsv
+A record of all core core in each genome and the pase pairs and accessory genes between them. This file is often too large to manually inspect but is usefull for [querying during analysis]().  
+
 ### core_core_accessory_gene_content.tsv
+File holding the genome of core pair that have accessory between them. The alast column is giving percent presence category of ```low_frequency``` or ```intermediate_frequeny```. By default the cut-off is at 0.01%, but can be user-defined. Important to note: All core pairs will not appear in this file, only the ones with accessory genes between them. This also means that the same core pair can appear multiple times, if more than one accessory genes is found between a core pair.
+
 ### core_segments.csv
+Contain the segments of 'stable' core gene pairs identified by Corekaburra. Segments are names by the core genes of each segment end, and each core gene is given an index with segments.
+
 ### no_accessory_core_segments.csv
+This file is somewhat linked to the ```core_segments.csv```. Segments in this file are sub-segments of the 'stable' segments above, meaning the naming is consistent across the two. Sub-segments are named by core genes at both ends, and given a unique index within their parent 'stable' segment. Each core gene in the sub-segment is also given an index.
+
+### coreless_contig_accessory_gene_content.tsv
+This file picks up ant contig that may appear in the genome of the pan-genome, but do not encode any core gene. This could be in the event of a plasmid, not found in large enough numbers of genomes, or a prophage not being assembled. This file could in some cases be of use to identify contigs of potential interest.
