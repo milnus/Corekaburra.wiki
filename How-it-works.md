@@ -18,6 +18,8 @@ Corekaburra seeks to address these limitations by integrating core gene synteny,
 The first step in corekaburra is defining core genes by presence and structure, using a threshold defined by the user. This generally is 100%, though can be dropped to account for sporadically missing or truncated genes due to missassembly, misannotation, or biological oddities.  
 For core genes consisting of smaller fragments, all fragments must be neighbouring one another on the same contig, with no other annotations between them. This decission is not perfect, but is the easiest in terms of parsing files and outputs. It will to some extent lower the number of core genes handled by Corekaburra. (If you have an idea of how to handle this problem let us know!)
 
+![Determine_core_gene](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Define_core_gene.png)
+
 # FIGURE - annotation of the pangenome with core- accessory
 # Co-annotation  o-o-o-o-o-o-o-o-o-
 # Core/accessory x-o-o-y-b-a-o-o-o-
