@@ -13,16 +13,8 @@ Corekaburra is written in Python 3.9, and can be installed via pip and conda. A 
 ## pip
 ```pip install corekaburra```
 
-## building a Conda environment from scratch
-```conda create -n Corekaburra python==3.9```  
-```conda activate Corekaburra```  
-```pip install corekaburra```
-
 ## Conda install
-```Coming```
-
-## Docker
-See the (Wiki for more information)[https://github.com/milnus/Corekaburra/wiki/Docker.md]
+```conda install -c bioconda corekaburra```
 
 ## Dependencies:
 ```python==3.9```
