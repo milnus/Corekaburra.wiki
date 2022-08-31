@@ -22,7 +22,7 @@ For core genes consisting of smaller fragments, all fragments must be neighbouri
 # Co-annotation  o-o-o-o-o-o-o-o-o-
 # Core/accessory x-o-o-y-b-a-o-o-o-
 ![core-gene-figure](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Core_pairs_figure.png)
-![Larger_Core_pairs_figure](/Wiki_figures/Core_pairs_figure_larger.png)
+![Larger_Core_pairs_figure](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Core_pairs_figure_larger.png)
 
 ## Core core pairs
 The next step is to look at each genome and determine: 
