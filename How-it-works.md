@@ -49,6 +49,7 @@ While core-core pairs are determined, we can record the size of any stretch of b
 # genome 1 x-y-o-o-o-b-a-
 # genome 2 x-y-------b-a-
 ![Accessory_inserted](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Accessory_insertion.png)
+![Accessory_insertion_larger_larger](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Accessory_insertion_larger.png)
 
 In the above example there are 3 genes inserted in between core-core pair y-b in genome 1. Whilst no genes are inserted in genome 2. 
 
@@ -71,6 +72,8 @@ These are simply found by passing the 'stable' core segments and making sure no 
 # genome 2 x-y-m-b---a-c-n-o
 # genome 3 x-y-c-a-i-b-m-n-o
 ![Stable_core_segment_search](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Stable_core_segment_search.png)
+![Stable_core_segment_search_larger](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Stable_core_segment_search_larger.png)
+
 
 In the above example we have three genomes with two core genes having ≥3 core gene neighbours. Core gene _y_ neighbours _x_, _c_, and _m_ and core gene _n_ neighbours _m_, _c_ and _o_. When searching for 'stable' core segments in the three genomes Corekaburra would identify: _x_-_y_, _c_-_a_-_b_-_m_, and _n_-_o_ as segments. When looking for sub-segments _c_-_a_-_b_-_m_ would be divided into _c_-_a_ and _b_-_m_, due to the presence of the accessory gene _i_ between _a_ and _b_ in _genome 3_.
 
@@ -86,6 +89,8 @@ This information can be usefull in some cases, where seqeunce breaks are induced
 # genome 2 a-b-P-H-A-G-E-c-d
 # genome 3 a-b-P-     -E-c-d
 ![Seqeunce_break_use](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Seqeunce_break_use.png)
+![Seqeunce_break_use_larger](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Seqeunce_break_use_larger.png)
+
 
 One thing to note about seqeunce break and their reporting is the ordering of the pair the include a sequence break. Normally names of core genes in a pair are sorted to construct the name of the pair. This is not the case for seqeunce breaks. This makes it so that a core gene, _X_ can be in pairs named seqeunce_break-_X_ and _X_-seqeunce_break. This does not mean that these pairs are different, but only that _X_ was found to be one either one end or the other in seperate genomes. 
 This decision makes it so that you can not have the 'same' core-pair twice in a genome, in the event of a single core gene on a conting, which would result in two pairs with the same name (sequence_break-_X_) in the same genome. 
