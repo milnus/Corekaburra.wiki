@@ -1,0 +1,35 @@
+# Down stream analyses
+Analysing the output of Corekaburra is highly dependant on the biological question driving the enquire. Here we aim to provide you with tool to aid your analysis or give you ideas on how to answer them. If you find variations or new ways of querying outputs not described here fell free to drop them in the [Issues](https://github.com/milnus/Corekaburra/issues) section and we will look to including them here.
+
+## Querying outputs
+Standard commandline tools like ```grep```, ```cut```, ```uniq``` and others are very usefull when querying the output of Corekaburra. They allow useres to easily pose and answer questions with minimal effort. In the following section we will walk through ways of querying output files that we have found usefull.
+
+### Get core-pairs with specific accessory gene between them
+The following line will give you all core pairs and the number of times each of them encode ```accessory_gene_x``` between them.  
+```grep 'accessory_gene_x' core_core_accessory_gene_content.tsv | cut -f 2,3 | sort | uniq -c```
+
+### Get all accessory genes between pair of core genes
+Searching for core genes we use a ```\t``` (tab) to seperate the two core genes as the file it tab-delimited.  
+```grep 'core_gene_1\tcore_gene_2' core_core_accessory_gene_content.tsv | cut -f 4 | sort | uniq -c```
+
+### Get all accessory genes next to core gene and seqeunce break
+As core-pairs containing a seqeunce break are not sorted we have to make grep look for both arrangements of a core gene (core_gene_1 in this case) and a seqeunce break. This is done with ```\|``` seperating the two patterns we are looking for.  
+```grep core_gene_1\tSeqeunce_break\|Seqeunce_break\tcore_gene_1 core_core_accessory_gene_content.tsv | cut -f 4 | sort | uniq -c```
+
+### Get accessory genes between specific core-pair in a genome
+Searching for accessory genes in a specific genome is like searching for accessory between a specificed core-pair, but added an additional column for the genome in question (Again using ```\t```).  
+```grep 'genome_x\tcore_gene_1\tcore_gene_2' core_core_accessory_gene_content.tsv | cut -f 4```
+
+### Get distribution of accessory genes between core-pair
+This line is useful to get an idea of how many genomes and accessory genes that have and are inserted across a dataset.  
+```grep 'core_gene_1\tcore_gene_2' low_frequency_gene_placement.tsv | cut -f 5 | sort | uniq -c```
+
+### Get lines for core pair that have accessory genes inserted
+A good way of isolating genomes with inserted accessory genes for futher analysis is using ```grep```'s  -v option to exclude matches. This is done in combination with a ```\t``` and ```\r``` to signify that it is the last column we want to match.  
+```grep 'core_gene_1\tcore_gene_2' low_frequency_gene_placement.tsv | grep -v \t0\r```
+
+### Get distribution of basepairs between core-pair
+Sometimes to gase if there could be changes is number of base pairs between two genes. Between two core genes a distribution of this can be produced by:   
+```grep 'core_gene_1\tcore_gene_2' low_frequency_gene_placement.tsv | cut -f 4 | sort | uniq -c```
+
+## Analysis ideas

@@ -26,10 +26,13 @@ complete_genome_4.gff
 complete_genome_5
 ```
 
-### Core percentage and low_frequency percentage.
-## TODO
+### Core percentage and low-frequency percentage
+Changing the percentage of genomes in which a gene must be present to be called a core gene is often variable from one analysis to another. Due to this Corekaburra allows users to change this parameter using the ```-cc``` (core cutoff) parameter. This is by default set to 1.0 (100%) presence across all genomes. Presence for core genes is determined by number of genomes multiplied by the core cutoff floored.
+
+A secondary cutoff value ```-lc``` (low cutoff) is given and influences the last column of the ```core_core_accessory_gene_content.tsv``` file. The input to this parameter can not be larger than the core cutoff, and is calculated by number of genomes multiplied by low cutoff value rounded up.
 
 ## Outputs
+An important thing to not on the output of Corekaburra is the sorting of goere genes in a core-pair. The two core genes in a pair is ordered by alphabetical order, if none of the 'genes' are a sequence-break. If a seqeunce break is identified as part of a pair, the pair is not ordered. Ordering pairs with seqeunce-breaks could result in pairs occuring more times than the number of genomes, which does not make much sence. Therefor be mindfull that seqeunce-break pairs are not ordered and depending on you analysis you can ignore this or order them yourself after the fact.
 ### core_pair_summary.csv
 This file is a go-to file in terms of getting a glance of the results. It contains an overview of all core pairs identified accross the pan-genome. It is reported how often: a pair occurs, each core gene occur, and the core gene co-occur in a genome. Basepairs and accessory genes between core genes in a pair is reported with minimum, maximum, mean and median values. 
 
