@@ -27,9 +27,9 @@
    * [Exit statuses](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#exit-statuses)
  
 <!--- Set up Down Stream Analyses --->
-* [Down Stream Analyses](https://github.com/milnus/Corekaburra/wiki/Down_stream_analyses)
-  * [Querying output files](https://github.com/milnus/Corekaburra/wiki/Down_stream_analyses#Querying-outputs)
-  * [Analysis ideas](https://github.com/milnus/Corekaburra/wiki/Down_stream_analyses#Analysis-ideas)
+* [Down Stream Analyses](https://github.com/milnus/Corekaburra/wiki/Down-stream-analyses)
+  * [Querying output files](https://github.com/milnus/Corekaburra/wiki/Down-stream-analyses#Querying-outputs)
+  * [Analysis ideas](https://github.com/milnus/Corekaburra/wiki/Down-stream-analyses#Analysis-ideas)
 
 <!--- Set up How it works --->
 * [**How it works**](https://github.com/milnus/Corekaburra/wiki/How-it-works) 
