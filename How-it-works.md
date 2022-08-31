@@ -21,9 +21,6 @@ For core genes consisting of smaller fragments, all fragments must be neighbouri
 # FIGURE - annotation of the pangenome with core- accessory
 # Co-annotation  o-o-o-o-o-o-o-o-o-
 # Core/accessory x-o-o-y-b-a-o-o-o-
-![core-gene-figure](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Core_pairs_figure.png)
-![Larger_Core_pairs_figure](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Core_pairs_figure_larger.png)
-![Core_pairs_figure_even_larger](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Core_pairs_figure_even_larger.png)
 ![Core_pairs_figure_4](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Core_pairs_figure_4.png)
 
 
@@ -48,7 +45,6 @@ While core-core pairs are determined, we can record the size of any stretch of b
 # FIGURE - accessory inserted
 # genome 1 x-y-o-o-o-b-a-
 # genome 2 x-y-------b-a-
-![Accessory_inserted](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Accessory_insertion.png)
 ![Accessory_insertion_larger_larger](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Accessory_insertion_larger.png)
 
 In the above example there are 3 genes inserted in between core-core pair y-b in genome 1. Whilst no genes are inserted in genome 2. 
@@ -71,7 +67,6 @@ These are simply found by passing the 'stable' core segments and making sure no 
 # genome 1 x-y-c-a---b-m-n-o
 # genome 2 x-y-m-b---a-c-n-o
 # genome 3 x-y-c-a-i-b-m-n-o
-![Stable_core_segment_search](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Stable_core_segment_search.png)
 ![Stable_core_segment_search_larger](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Stable_core_segment_search_larger.png)
 
 
@@ -88,7 +83,6 @@ This information can be usefull in some cases, where seqeunce breaks are induced
 # genome 1 a-b-c-d
 # genome 2 a-b-P-H-A-G-E-c-d
 # genome 3 a-b-P-     -E-c-d
-![Seqeunce_break_use](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Seqeunce_break_use.png)
 ![Seqeunce_break_use_larger](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Seqeunce_break_use_larger.png)
 
 
