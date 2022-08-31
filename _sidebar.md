@@ -28,8 +28,8 @@
  
 <!--- Set up Down Stream Analyses --->
 * [Down Stream Analyses](https://github.com/milnus/Corekaburra/wiki/Down_stream_analyses)
-  * [Querying output files](https://github.com/milnus/Corekaburra/wiki/Querying-outputs)
-  * [Analysis ideas](https://github.com/milnus/Corekaburra/wiki/Analysis-ideas)
+  * [Querying output files](https://github.com/milnus/Corekaburra/wiki/Down_stream_analyses#Querying-outputs)
+  * [Analysis ideas](https://github.com/milnus/Corekaburra/wiki/Down_stream_analyses#Analysis-ideas)
 
 <!--- Set up How it works --->
 * [**How it works**](https://github.com/milnus/Corekaburra/wiki/How-it-works) 
