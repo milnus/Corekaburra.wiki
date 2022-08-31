@@ -12,7 +12,7 @@ One additional tip to make Corekaburra accept you pan-genome is to have the ```I
 Some core genes may not appear in the ```core_gene_segments.csv``` file due to them being connected to many other core genes, that themselves are connected to many other genes. This means that the gene is not able to be confidently called, as being 'stable' in its connection to other genes.
 
 ## Handling of complete genomes
-GFF files are not an easy animal to handle, when it comes to indication of 'complete' and/or 'closed' genomes. [Convention](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) seems to be to add a line in the beggining of a specific segment's (contig/chromosome/plasmid/prophage/etc.) annotations with the feature column being ```region```, coordinates being the lentgh of the contig, and a flag for ```is_circlular=True``` in the attributes column.
+GFF files are not an easy animal to handle, when it comes to indication of 'complete' and/or 'closed' genomes. [Convention](https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md) seems to be to add a line in the beggining of a specific segment's (contig/chromosome/plasmid/prophage/etc.) annotations with the feature column being ```region```, coordinates being the lentgh of the contig, and a flag for ```is_circlular=True``` in the attributes column.  
 **_Why not handle complete genomes in corekaburra this way?_**  
 Good question, and it is something we may add in the future. As a starting point a single text file, with semi-flexible naming allowed, is easy to produce, stable (can be reffered to later on), and can easilly have genomes added or removed for additional runs.
 
