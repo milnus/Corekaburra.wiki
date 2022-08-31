@@ -21,6 +21,7 @@ For core genes consisting of smaller fragments, all fragments must be neighbouri
 # FIGURE - annotation of the pangenome with core- accessory
 # Co-annotation  o-o-o-o-o-o-o-o-o-
 # Core/accessory x-o-o-y-b-a-o-o-o-
+![core-gene-figure](Wiki_figures/Core_pairs_figure.pdf)
 
 ## Core core pairs
 The next step is to look at each genome and determine: 
