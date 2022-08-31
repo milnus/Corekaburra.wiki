@@ -23,6 +23,7 @@ For core genes consisting of smaller fragments, all fragments must be neighbouri
 # Core/accessory x-o-o-y-b-a-o-o-o-
 ![core-gene-figure](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Core_pairs_figure.png)
 ![Larger_Core_pairs_figure](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Core_pairs_figure_larger.png)
+![Core_pairs_figure_even_larger](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Core_pairs_figure_even_larger.png)
 
 ## Core core pairs
 The next step is to look at each genome and determine: 
