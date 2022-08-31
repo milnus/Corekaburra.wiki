@@ -22,6 +22,7 @@ For core genes consisting of smaller fragments, all fragments must be neighbouri
 # Co-annotation  o-o-o-o-o-o-o-o-o-
 # Core/accessory x-o-o-y-b-a-o-o-o-
 ![core-gene-figure](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Core_pairs_figure.png)
+![Larger_Core_pairs_figure](/Wiki_figures/Core_pairs_figure_larger.png)
 
 ## Core core pairs
 The next step is to look at each genome and determine: 
@@ -87,5 +88,4 @@ One thing to note about seqeunce break and their reporting is the ordering of th
 This decision makes it so that you can not have the 'same' core-pair twice in a genome, in the event of a single core gene on a conting, which would result in two pairs with the same name (sequence_break-_X_) in the same genome. 
 
 ## reporting and outputs
-*** remember to mention the sorting of core gene names in a pair ***
-See (Output)[] section of wiki
+For a full description of output files see [the section](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#outputs) on this.
