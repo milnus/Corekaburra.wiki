@@ -20,17 +20,14 @@ For core genes consisting of smaller fragments, all fragments must be neighbouri
 
 ![Determine_core_gene](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Define_core_gene.png)
 
-# FIGURE - annotation of the pangenome with core- accessory
-# Co-annotation  o-o-o-o-o-o-o-o-o-
-# Core/accessory x-o-o-y-b-a-o-o-o-
-![Core_pairs_figure_4](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Core_pairs_figure_4.png)
-
 
 ## Core core pairs
 The next step is to look at each genome and determine: 
 1. The order of genes (done by referring to the original gff files).
 2. Which core genes are adjacent in the genome (or abutting a sequence break).
 3. How many base pairs and what number of accessory genes are between each core-core pair. 
+
+![Core_pairs_figure_4](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Core_pairs_figure_4.png)
 
 In the above example the core-core pairs determined would be:  
 sb-a  
@@ -44,9 +41,6 @@ where sb is sequence break/ends of contigs
 ## Accessory content  
 While core-core pairs are determined, we can record the size of any stretch of basepairs and the number of genes annotated in this accessory segment.
 
-# FIGURE - accessory inserted
-# genome 1 x-y-o-o-o-b-a-
-# genome 2 x-y-------b-a-
 ![Accessory_insertion_larger_larger](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Accessory_insertion_larger.png)
 
 In the above example there are 3 genes inserted in between core-core pair y-b in genome 1. Whilst no genes are inserted in genome 2. 
@@ -65,10 +59,6 @@ These segments are 'stable' (not broken by rearrangements or genes that move to 
 Corekaburra also identifies another type of segment (sub-segments), which are segments not interupted by insertion of accessory genes.
 These are simply found by passing the 'stable' core segments and making sure no accessory genes are inserted between core pairs across all genomes.  
 
-# FIGURE - Segment search
-# genome 1 x-y-c-a---b-m-n-o
-# genome 2 x-y-m-b---a-c-n-o
-# genome 3 x-y-c-a-i-b-m-n-o
 ![Stable_core_segment_search_larger](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Stable_core_segment_search_larger.png)
 
 
@@ -76,20 +66,15 @@ In the above example we have three genomes with two core genes having ≥3 core 
 
 Changes in core pairs like y-c and m-n in genome 1 and y-m and c-n in genome 2 are indicative of a rearrangment. These can clearly be seen when comparing a handfull of genomes or the gff files but would be difficult to discern from the pangenome output alone, without core gene synteny. 
 
-## dealing with sequence breaks
+## Dealing with sequence breaks
 Until every genome we sequence is a 'closed/complete' genome we have to deal with 'incomplete/broken' genomes. This results in some core genes being next to sequence breaks. When this happens, Corekaburra will report this. It will, as with of core core pairs, report the number of basepairs and potential accessory genes until the break occurs.
 
 This information can be usefull in some cases, where seqeunce breaks are induced by specific events, such as insertion of mobile genetic elements. In the example figure genome 1 carries no propahge and assembles nicely. Genome 2 carries a prophage between core gene _b_ and _c_. In genome 3 _b_ neighbours a seqeunce break, but in between _b_ and the break is acccessory gene _P_ indicating a potential insertion of some mobile genetic element, and with knowledge of genome 2 we could suspect it being a prophage of sorts. Out suspicion is increase by the presence of _E_ in the region between the seqeunce break and _c_.
 
-# FIGURE - Sequence break's usefullness
-# genome 1 a-b-c-d
-# genome 2 a-b-P-H-A-G-E-c-d
-# genome 3 a-b-P-     -E-c-d
 ![Seqeunce_break_use_larger](https://github.com/milnus/Corekaburra/wiki/Wiki_figures/Seqeunce_break_use_larger.png)
-
 
 One thing to note about seqeunce break and their reporting is the ordering of the pair the include a sequence break. Normally names of core genes in a pair are sorted to construct the name of the pair. This is not the case for seqeunce breaks. This makes it so that a core gene, _X_ can be in pairs named seqeunce_break-_X_ and _X_-seqeunce_break. This does not mean that these pairs are different, but only that _X_ was found to be one either one end or the other in seperate genomes. 
 This decision makes it so that you can not have the 'same' core-pair twice in a genome, in the event of a single core gene on a conting, which would result in two pairs with the same name (sequence_break-_X_) in the same genome. 
 
-## reporting and outputs
+## Reporting and outputs
 For a full description of output files see [the section](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#outputs) on this.

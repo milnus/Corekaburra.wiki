@@ -16,6 +16,9 @@ Corekaburra is written in Python 3.9, and can be installed via pip and conda. A 
 ## Conda install
 ```conda install -c bioconda corekaburra```
 
+## Docker
+See the (Docker tab)[https://github.com/milnus/Corekaburra/wiki/Docker.md] for more
+
 ## Dependencies:
 ```python==3.9```
 ### Python packages:
@@ -25,9 +28,10 @@ Corekaburra is written in Python 3.9, and can be installed via pip and conda. A 
 
 # Help
 ```
-usage: Corekabura -ig file.gff [file.gff ...] -ip path/to/pan_genome [-cg complete_genomes.txt] [-a] [-cc 1.0] [-lc 0.05] [-o path/to/output] [-p OUTPUT_PREFIX] [-d] [-c int] [-l | -q] [-h]
+usage: Corekaburra -ig file.gff [file.gff ...] -ip path/to/pan_genome [-cg complete_genomes.txt] [-cc 1.0] [-lc 0.05] [-o path/to/output] [-p OUTPUT_PREFIX] [-c int] [-l | -q] [-h] [-v]
 
-Welcome to Corekaburra! An extension to pan-genome analyses that summarise genomic regions between core genes and segments of neighbouring core genes using gene synteny from a set of input genomes and a pan-genome folder.
+Welcome to Corekaburra! An extension to pan-genome analyses that summarise genomic regions between core genes and segments of neighbouring core genes using gene synteny from a set of input genomes and a pan-
+genome folder.
 
 Required arguments:
   -ig file.gff [file.gff ...], --input_gffs file.gff [file.gff ...]
@@ -38,8 +42,6 @@ Required arguments:
 Analysis modifiers:
   -cg complete_genomes.txt, --complete_genomes complete_genomes.txt
                         text file containing names of genomes that are to be handled as complete genomes
-  -a, --no_annotate_refound
-                        Flag to toggle off the creation of new gff files, with annotation of refound genes. Only done if input pangenome is detected as coming from Panaroo
   -cc 1.0, --core_cutoff 1.0
                         Percentage of isolates in which a core gene must be present [default: 1.0]
   -lc 0.05, --low_cutoff 0.05
@@ -50,14 +52,13 @@ Output control:
                         Path to where output files will be placed [default: current folder]
   -p OUTPUT_PREFIX, --prefix OUTPUT_PREFIX
                         Prefix for output files, if any is desired
-  -d, --discard_corrected
-                        Discard gff files corrected with refound genes identified by Panaroo - Only compativle if pan-genome comes from Panaroo [Default: Corrected files are kept]
 
 Other arguments:
   -c int, --cpu int     Give max number of CPUs [default: 1]
   -l, --log             Record program progress in for debugging purpose
   -q, --quiet           Only print warnings
   -h, --help            Show help function
+  -v, --version         show program's version number and exit
 ```
 
 # Inputs
