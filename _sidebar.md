@@ -5,26 +5,29 @@
 <!--- Set up Quick start --->
 * [**Quick start**](https://github.com/milnus/Corekaburra/wiki/Quick-start)
   * [Installation](https://github.com/milnus/Corekaburra/wiki/Quick-start#installation)
-  * [Constructing pangenome](https://github.com/milnus/Corekaburra/wiki/Quick-start#constructing-pangenome)
-  * [Genomes](https://github.com/milnus/Corekaburra/wiki/Quick-start#genomes)
-  * [Results](https://github.com/milnus/Corekaburra/wiki/Quick-start#results)
-  * [Improvements](https://github.com/milnus/Corekaburra/wiki/Quick-start#improvements)
+  * [Inputs](https://github.com/milnus/Corekaburra/wiki/Quick-start#inputs)
+  * [Outputs](https://github.com/milnus/Corekaburra/wiki/Quick-start#outputs)
   * [Post-processing](https://github.com/milnus/Corekaburra/wiki/Quick-start#post-processing)
+  * [Bugs and feature requests](https://github.com/milnus/Corekaburra/wiki/Quick-start#Bug-reporting-and-feature-requests)
 
 <!--- Docker --->
 * [**Docker Container**](https://github.com/milnus/Corekaburra/wiki/Docker)
  
 <!--- Set up Example workflow --->
-* [**Example workflo**](https://github.com/milnus/Corekaburra/wiki/Example-workflow) 
+* [**Example workflow**](https://github.com/milnus/Corekaburra/wiki/Example-workflow) 
  
 <!--- Set up Inputs and outputs ---> 
 * [**Input and outputs**](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs)
    * [Inputs](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#inputs)
+     * [Genomes (Gff files)](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#genomes)
+     * [Pan-genome](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#pan-genome)
+     * [Complete genomes](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#complete-genomes)
+     * [Gene frequency percentages](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#core-percentage-and-low-frequency-percentage)
    * [Outputs](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#outputs)
-     * [core_pair_summary.csv](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#core_pair_summary_csv)
-     * [low_frequency_gene_placement.tsv](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#low_frequency_gene_placement_tsv)
-     * [core_segments.csv](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#core_segments_csv)
-     * [no_accessory_core_segments.csv](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#no_accessory_core_segments_csv)
+     * [core_pair_summary](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#core_pair_summary_csv)
+     * [low_frequency_gene_placement](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#low_frequency_gene_placement_tsv)
+     * [core_segments](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#core_segments_csv)
+     * [no_accessory_core_segments](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#no_accessory_core_segments_csv)
      * [Coreless contigs](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#coreless_contig_accessory_gene_contenttsv)
  
 <!--- Set up Down Stream Analyses --->

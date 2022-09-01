@@ -10,11 +10,11 @@ Corekaburra fits into the existing frameworks of bioinformatics pipelines for pa
 
 # Installation
 Corekaburra is written in Python 3.9, and can be installed via pip and conda. A Docker container is also available.
-## pip
-```pip install corekaburra```
-
 ## Conda install
 ```conda install -c bioconda corekaburra```
+
+## pip
+```pip install corekaburra```
 
 ## Docker
 See the (Docker tab)[https://github.com/milnus/Corekaburra/wiki/Docker.md] for more
@@ -108,6 +108,9 @@ The file ```core_segments.csv``` containg all segments of minimum two core genes
 
 ## Core-less contigs
 ```core_segments.csv``` gives all contigs identified in genomes (Gff) that does not contain a core gene cluster, but only accessory genes. Each contig is given by contig name, its Gff file, and number of low- and intermediate frequency genes found on the contig. 
+
+# Post processing
+This highly depends on the question you are asking. Some general ideas, tips, and tricks for [downstream analyses](https://github.com/milnus/Corekaburra/wiki/Down-stream-analyses) have been collated. If you find new things to look at or ways of doing things, [let us know](https://github.com/milnus/Corekaburra/issues) and we will look at incorporating them. 
 
 # For more info
 For more into on Corekaburra, its workings, inputs, outputs and more see the (wiki)[https://github.com/milnus/Corekaburra/wiki]

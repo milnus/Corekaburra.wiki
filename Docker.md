@@ -32,4 +32,4 @@ Display the version number:
 $ docker run -i Corekaburra Corekaburra --version
 ```
 
-For more on running Corekaburra see: [Example workflow]()
+For more on running Corekaburra see: [Example workflow](https://github.com/milnus/Corekaburra/wiki/Example-workflow#Running-Corekaburra)

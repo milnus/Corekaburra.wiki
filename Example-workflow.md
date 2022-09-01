@@ -1,5 +1,5 @@
 # Example workflow
-This
+This is a short tutorial/walk-through guide on producing a small pan-genome and running Corekaburra. This is not a 'best practice' for producing a pan-genome for your specific analysis, as this processes depends on your question to answer. If you find and thing unclear or see a way to improve the following tutorial [let us know](https://github.com/milnus/Corekaburra/issues)
 
 ## Genomes used
 Four this simples example we use four genomes of *Streptococcus pyogenes*. 5448.gff, NCTC8198.gff, anad SF370.gff are all reference genomes for the lineage of *S. pyogenes* called *emm1*. H293.gff is a reference for the *emm12* lineage.  
