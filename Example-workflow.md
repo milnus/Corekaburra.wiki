@@ -4,7 +4,8 @@ This is a short tutorial/walk-through guide on producing a small pan-genome and 
 ## Genomes used
 Four this simples example we use four genomes of *Streptococcus pyogenes*. 5448.gff, NCTC8198.gff, anad SF370.gff are all reference genomes for the lineage of *S. pyogenes* called *emm1*. H293.gff is a reference for the *emm12* lineage.  
 ```$ ls Input_Gff_files/ ```  
-```5448.gff	H293.gff	NCTC8198.gff	SF370.gff```
+```5448.gff	H293.gff	NCTC8198.gff	SF370.gff```  
+The genomes used can be found [here](https://github.com/milnus/corekaburra/Example_workflow/Input_Gff_files)
 
 ## Build a pan-genome
 We start by build a pan-genome. In this case a simple pan-genome using four genomes of *Streptoccus pyogenes* and the pan-genome tool [Panaroo](https://github.com/gtonkinhill/panaroo) (version 1.3.0).  
