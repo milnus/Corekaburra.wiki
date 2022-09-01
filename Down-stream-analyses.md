@@ -33,3 +33,18 @@ Sometimes to gase if there could be changes is number of base pairs between two 
 ```grep 'core_gene_1\tcore_gene_2' low_frequency_gene_placement.tsv | cut -f 4 | sort | uniq -c```
 
 ## Analysis ideas
+Most often an analysis of the ```Corekaburra``` output starts with the ```core_pair_summary.csv``` file. This file provides a good overview with multiple sources of information (see output section for [more](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#core_pair_summary_csv)).
+
+### A general approach
+Sorting the ```core_pair_summary.csv``` file by ```max_acc``` and going through each core-pair region down to a minimum number of accessory genes (3, 5, or 10, depending on aim), noting what is in each region (mobile genetic elements, other accessory genes, potential relation to function) can be a good way of analysing a pan-genome more in depth. This process is laborus and can to some extend be automated.
+
+### Looking for mobile genetic elements?
+Some mobile genetic elements (Prophages, integrative conjugative elements, transposons etc.) can be large in relation to number of encoded genes. Because of this, sorting the ```core_pair_summary.csv``` file by ```max_acc``` will give you an easier time detemining which core-pair regions to examine. Using a tools like [Magphi](https://github.com/milnus/magphi) with nucleotide seqeunces of core-pairs as seed-sequences, it can be easy to pull out and examine regions of interest.
+
+### Looking for genomic inversions
+Genomic inversions/rearrangements have been linked to adaptations in a population. One example can be found in [*Enterococcus faecium*](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8116687/). It is possible to identify inversions using the Corekaburra output, but the process can require some wrangling of the output files. First candidate core-pairs produced by inversions must be identified, next genomes containing these pairs must be found. This process is of course easier in complete genomes, where synteny is complete. However, it can be done in incomplete genomes with more work and potential follow-up experiments.
+
+### Wilder but untested ideas
+- Increasing the power of GWAS or association like studies?  
+  Could accessory genes be summaried based on co-occurrence across genomes and core regions to decrease the number of statistical tests carried out in association studies, therefor increasing power?
+  
