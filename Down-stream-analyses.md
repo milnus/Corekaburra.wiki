@@ -10,7 +10,8 @@ The following line will give you all core pairs and the number of times each of 
 
 ### Get all accessory genes between pair of core genes
 Searching for core genes we use a ```\t``` (tab) to seperate the two core genes as the file it tab-delimited.  
-```grep 'core_gene_1\tcore_gene_2' core_core_accessory_gene_content.tsv | cut -f 4 | sort | uniq -c```
+```grep 'core_gene_1\tcore_gene_2' core_core_accessory_gene_content.tsv | cut -f 4 | sort | uniq -c```  
+If you know a pair of core genes should give you a result, but does not. Try changing around the core genes, as the core pairs of the output are sorted.
 
 ### Get all accessory genes next to core gene and seqeunce break
 As core-pairs containing a seqeunce break are not sorted we have to make grep look for both arrangements of a core gene (core_gene_1 in this case) and a seqeunce break. This is done with ```\|``` seperating the two patterns we are looking for.  
