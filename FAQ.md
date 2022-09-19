@@ -16,3 +16,8 @@ GFF files are not an easy animal to handle, when it comes to indication of 'comp
 **_Why not handle complete genomes in corekaburra this way?_**  
 Good question, and it is something we may add in the future. As a starting point a single text file, with semi-flexible naming allowed, is easy to produce, stable (can be reffered to later on), and can easilly have genomes added or removed for additional runs.
 
+## Can Corekaburra be used without a complete genome?
+Yes, Corekaburra is designed so that you are not required to have a complete genome. If you use only draft genomes let us know if you get a closed ['pseudo' structure of your genome](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#Core_gene_grapgh.gml)! It would be awsome to see!
+
+## Is it possible to use multi chromosome species?
+Yes, we have tested Corekaburra on *Burkholderia cenocepacia*, a three chromosome species often with a additional plasmid. This worked well and can give information about interactions across chromosomes.

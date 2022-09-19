@@ -30,7 +30,7 @@ A good way of isolating genomes with inserted accessory genes for futher analysi
 ```grep 'core_gene_1\tcore_gene_2' low_frequency_gene_placement.tsv | grep -v \t0\r```
 
 ### Get distribution of basepairs between core-pair
-Sometimes to gase if there could be changes is number of base pairs between two genes. Between two core genes a distribution of this can be produced by:   
+Sometimes it is usefull to see if there could be changes is number of base pairs between two genes. Between two core genes a distribution of this can be produced by:   
 ```grep 'core_gene_1\tcore_gene_2' low_frequency_gene_placement.tsv | cut -f 4 | sort | uniq -c```
 
 ## Analysis ideas
@@ -48,4 +48,7 @@ Genomic inversions/rearrangements have been linked to adaptations in a populatio
 ### Wilder but untested ideas
 - Increasing the power of GWAS or association like studies?  
   Could accessory genes be summaried based on co-occurrence across genomes and core regions to decrease the number of statistical tests carried out in association studies, therefor increasing power?
-  
+
+- Understand genome structure without having a complete genome  
+  If you have enough genomes that are not closed/complete, is it then possible to get a 'pseudo' structure of the genome by using core gene synteny from all genomes. This would require all genomes to assemble across different regions, therefor correcting and overlapping differing parts of the 'pseudo' structure. This is complicated by genomes not having one single structure or layout due to rearrangements, and some parts of genomes being more likely to assemble poorly (regions with rRNAs and tRNAs as an example).  
+  Having a pseudo structure could help in scaffolding draft genomes into a complete genome, with some caveats.

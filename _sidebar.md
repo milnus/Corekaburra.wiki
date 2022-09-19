@@ -26,6 +26,7 @@
    * [Outputs](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#outputs)
      * [core_pair_summary](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#core_pair_summary_csv)
      * [low_frequency_gene_placement](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#low_frequency_gene_placement_tsv)
+     * [Core+gene_graph](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#Core_gene_grapgh.gml)
      * [core_segments](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#core_segments_csv)
      * [no_accessory_core_segments](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#no_accessory_core_segments_csv)
      * [Coreless contigs](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#coreless_contig_accessory_gene_contenttsv)

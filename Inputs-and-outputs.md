@@ -46,6 +46,9 @@ A record of all core pairs in each genome and the number of nucleotides and acce
 ### core_core_accessory_gene_content.tsv
 File holding the genome of core pair that have accessory between them. The alast column is giving percent presence category of ```low_frequency``` or ```intermediate_frequeny```. By default the cut-off is at 0.01%, but can be user-defined. Important to note: All core pairs will not appear in this file, only the ones with accessory genes between them. This also means that the same core pair can appear multiple times, if more than one accessory genes is found between a core pair.
 
+### Core_gene_grapgh.gml
+This is a graph with core genes as nodes and edges symbolising connections between them across genomes. The weight of edges is the number of times two core genes are connectd. This graph can be loaded into Cytoscape the same way as a [pan-genome graph from Panaroo can be](https://gtonkinhill.github.io/panaroo/#/vis/cytoscape). This graph can  be usefull when looking for inversions of genomes within the pan-genome. 
+
 ### core_segments.csv
 Contain the segments of 'stable' core gene pairs identified by Corekaburra. Segments are names by the core genes of each segment end, and each core gene is given an index with segments.
 
