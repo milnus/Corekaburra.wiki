@@ -1,17 +1,17 @@
 # Example workflow
-This is a short tutorial/walk-through guide on producing a small pan-genome and running Corekaburra. This is not a 'best practice' for producing a pan-genome for your specific analysis, as this processes depends on your question. If you find anything unclear, or see a way to improve the following tutorial [let us know](https://github.com/milnus/Corekaburra/issues)
+This is a short tutorial/walk-through guide on producing a small pan-genome and running Corekaburra. This is not a 'best practice' for producing a pan-genome for your specific analysis, as this process depends on your question. If you find anything unclear, or see a way to improve the following tutorial [let us know](https://github.com/milnus/Corekaburra/issues)
 
 ## Genomes used
 For this simples example we use four genomes of *Streptococcus pyogenes*. ``5448.gff``, ```NCTC8198.gff```, and ```SF370.gff``` are all reference genomes for the lineage of *S. pyogenes* called *emm1*. ```H293.gff``` is a reference for the *emm12* lineage.  
 The genomes used can be found [here](https://github.com/milnus/corekaburra/Example_workflow/Input_Gff_files), and should be downloaded if you want to follow this example.  
   
 Navigate to the folder in which you have downloaded the folder holding the Gff files.
-Lets inspect the folder:  
+Let us inspect the folder:  
 ```$ ls Input_Gff_files/ ```  
 ```5448.gff	H293.gff	NCTC8198.gff	SF370.gff```  
 
 ## Build a pan-genome
-We start by build a pan-genome. In this case a simple pan-genome using four genomes using the pipeline [Panaroo](https://github.com/gtonkinhill/panaroo) (version 1.3.0).  
+We start by building a pan-genome. In this case a simple pan-genome with four genomes, using the pipeline [Panaroo](https://github.com/gtonkinhill/panaroo) (version 1.3.0).  
 The command we use is:  
 ```$ panaroo --clean-mode strict -i Input_Gff_files/*.gff -o Simple_test_pangenome```
 
@@ -26,7 +26,7 @@ To get a quick overview of the pan-genome we can inspect the ```summary_staticis
 ```Total genes	(0% <= strains <= 100%)	2029```
 
 ### Correcting Gff files (only done for Panaroo)
-As Panaroo tries to improve annoatation of genomes, some genes are *refound*. These are not included in the Gff files by default, but ```panaroo``` version 1.3.0 includes a script to do so. We run the ```panaroo-generate-gffs``` script to correct the Gff files:    
+As Panaroo tries to improve annotation of genomes, some genes are *refound*. These are not included in the Gff files by default, but ```panaroo``` version 1.3.0 includes a script to do so. We run the ```panaroo-generate-gffs``` script to correct the Gff files:    
 ```$ panaroo-generate-gffs -i Input_Gff_files/*.gff -f prokka -o Simple_test_pangenome/```
 
 We now have corrected gff files in the ```panaroo``` output directory:  
@@ -49,12 +49,12 @@ As all of the genomes in this example are complete/closed genomes we create an i
 ```Simple_test_pangenome/postpanaroo_gffs/SF370.gff```  
 
 ### Corekaburra
-Now  we are ready to run ```Corekaburra``` on out pan-genome!  
+Now  we are ready to run ```Corekaburra``` on our pan-genome!  
   
 We use the following command:   
 ```Corekaburra -ig Simple_test_pangenome/postpanaroo_gffs/*.gff -ip Simple_test_pangenome/ -cg Complete_genomes.txt -o Simple_genomes_corekaburra```
 
-In the stdout and ```.log``` file  we get information on numbers of core genes and other categories identified by Corekaburra (see below). In this case Corekaburra finds as many core genes with 'useful' syntenic information as ```Panaroo``` did, 1496. This may not always be the case, especially as datasets gets larger and more complex in terms of fragmented genes.   
+In the stdout and ```.log``` file  we get information on numbers of core genes and other categories identified by Corekaburra (see below). In this case Corekaburra finds as many core genes with 'useful' syntenic information as ```Panaroo``` did, 1496. This may not always be the case, especially as datasets get larger and more complex in terms of fragmented genes.   
 ```A total of:```  
 ```1496 core gene clusters were identified```  
 ```324 low frequency gene clusters were identified```  

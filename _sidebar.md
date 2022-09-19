@@ -41,7 +41,7 @@
   * [Purpose](https://github.com/milnus/Corekaburra/wiki/How-it-works#purpose)
   * [Core gene determination](https://github.com/milnus/Corekaburra/wiki/How-it-works#core-gene-determination)
   * [Core-core pairs](https://github.com/milnus/Corekaburra/wiki/How-it-works#core-core-pairs)
-  * [Accessory contet](https://github.com/milnus/Corekaburra/wiki/How-it-works#accessory-content)
+  * [Accessory content](https://github.com/milnus/Corekaburra/wiki/How-it-works#accessory-content)
   * [Core gene segments](https://github.com/milnus/Corekaburra/wiki/How-it-works#accessory-content)
   * [Dealing with sequence breaks](https://github.com/milnus/Corekaburra/wiki/How-it-works#dealing-with-sequence-breaks)
  

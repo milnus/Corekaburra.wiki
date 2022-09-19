@@ -6,7 +6,7 @@ genes throughout the pan-genome that appear in all genomes given as input. Corek
 from standard pan-genome pipelines: [Roary](academic.oup.com/bioinformatics/article/31/22/3691/240757) and [Panaroo](genomebiology.biomedcentral.com/articles/10.1186/s13059-020-02090-4), but can be extended to other pipelines (see: [inputs](https://github.com/milnus/Corekaburra/wiki/Inputs-and-outputs#pan-genome)).
 
 # Why and When to use Corekaburra
-Corekaburra fits into the existing frameworks of bioinformatics pipelines for pan-genomes. It does not reinvent a new pan-genome pipeline, but leverages the existing ones. Because of this, Corekaburra is build as a natural extension of pan-genome analyses by summarising information and inferring relationships in the pan-genome otherwise not easily accessible via pan-genome graphs. Other tools provide similar outputs or information, but in their own standalone pan-genome analysis framework or pipeline. Such frameworks/pipelines are [PPanGGolin](https://doi.org/10.1371/journal.pcbi.1007732) and [Panakeia](https://doi.org/10.1186/s12864-022-08303-3). By building on top of existing tools Corekaburra frees users from potentially cross referencing between pan-genomes, which in itself is a challenging task. Corekaburra's workflow also allows it to be extended to any pan-genome tool, with an output similar to the gene_presence_absence.csv produced by Roary, making Corekaburra versatile for future implementations.
+Corekaburra fits into the existing frameworks of bioinformatics pipelines for pan-genomes. It does not reinvent a new pan-genome pipeline, but leverages the existing ones. Because of this, Corekaburra is built as a natural extension of pan-genome analyses by summarising information and inferring relationships in the pan-genome otherwise not easily accessible via pan-genome graphs. Other tools provide similar outputs or information, but in their own standalone pan-genome analysis framework or pipeline. Such frameworks/pipelines are [PPanGGolin](https://doi.org/10.1371/journal.pcbi.1007732) and [Panakeia](https://doi.org/10.1186/s12864-022-08303-3). By building on top of existing tools Corekaburra frees users from potentially cross referencing between pan-genomes, which in itself is a challenging task. Corekaburra's workflow also allows it to be extended to any pan-genome tool, with an output similar to the gene_presence_absence.csv produced by Roary, making Corekaburra versatile for future implementations.
 
 # Installation
 Corekaburra is written in Python 3.9, and can be installed via pip and conda. A Docker container is also available.
@@ -90,24 +90,24 @@ A second argument dividing accessory genes into two groups (Low frequency and In
 Corekaburra outputs multiple files ranging from summaries to more fine grained outputs. This is aimed at giving the user easy access to information, but still allowing for tailored or deep exploration. 
 
 ## Core regions
-A Core region is defined by two core genes flanking a stretch of the genome in at least one input genome (Gff). A core region can be described by a distance between the flanking core genes, positive if nucleotides can be found between then, and negative if the two genes overlap. Regions can also be described by number of encoded accessory genes, low- and intermediate frequency. Using core genes as reference for regions it is possible to compare the same region across genomes in the framework of a pan-genome. Additionally, with either or both the distance and number of encoded accessory genes in a region it is possible to identify regions of variability.
+A Core region is defined by two core genes flanking a stretch of the genome in at least one input genome (Gff). A core region can be described by a distance between the flanking core genes, positive if nucleotides can be found between them, and negative if the two genes overlap. Regions can also be described by the number of encoded accessory genes, low- and intermediate frequency. Using core genes as reference for regions it is possible to compare the same region across genomes in the framework of a pan-genome. Additionally, with either or both the distance and number of encoded accessory genes in a region it is possible to identify regions of variability.
 
-```core_pair_summary.csv``` summarise the identified core regions across input Gffs. Here information about occurrence and co-occurnece of each core gene pair, and individual core gene's occurrence can be found. Distance and accessory gene summary statistics (minimum, maximum, mean, and median) are given for each core pair.  
-This file is a good entery point to results in most analyses, and should give a good indication of which core regions that could be of interest.
+```core_pair_summary.csv``` summarise the identified core regions across input Gffs. Here information about occurrence and co-occurence of each core gene pair, and individual core gene's occurrence can be found. Distance and accessory gene summary statistics (minimum, maximum, mean, and median) are given for each core pair.  
+This file is a good entry point to results in most analyses, and should give a good indication of which core regions that could be of interest.
 
-```core_core_accessory_gene_content.tsv``` gives the placement of each accessory gene identified in core region across all Gffs. It is also given if the accessory gene is identified as a low- or intermediate frequency gene.
+```core_core_accessory_gene_content.tsv``` gives the placement of each accessory gene identified in core regions across all Gffs. It is also given if the accessory gene is identified as a low- or intermediate frequency gene.
 
-```low_frequency_gene_placement.tsv``` hold one line for each core region across all Gffs with the nucleotide distance, and number of accessory genes found between core genes.
+```low_frequency_gene_placement.tsv``` holds one line for each core region across all Gffs with the nucleotide distance, and number of accessory genes found between core genes.
 
 ## Core segments
-The following two files are only given if any core gene is found to have more than two unqiue core genes as neighbours across all input Gffs.
+The following two files are only given if any core gene is found to have more than two unique core genes as neighbours across all input Gffs.
 
-```core_segments.csv``` containg all segments of minimum two core genes identified the pan-genome. The start and end of a segments are defined by core genes with more than two unique neighbours, meaning they could be a potential breakpoint of a genomic inversion in at least one input Gff, or a misassembly.    
+```core_segments.csv``` containing all segments of minimum two core genes identified the pan-genome. The start and end of a segment is defined by core genes with more than two unique neighbours, meaning they could be a potential breakpoint of a genomic inversion in at least one input Gff, or a misassembly.    
 
 ```no_accessory_core_segments.csv``` divides segments given in ```core_segments.csv``` into smaller segments where core genes must form regions with no accessory genes between them across all Gffs. These segments could indicate potential operon structures, or other stable genomic features.
 
 ## Core-less contigs
-```core_segments.csv``` gives all contigs identified in Gffs that does not contain a core gene, but only accessory genes. Each contig is given by contig name, its Gff file name, and number of low- and intermediate frequency genes found on the contig. 
+```core_segments.csv``` gives all contigs identified in Gffs that do not contain a core gene, but only accessory genes. Each contig is given by contig name, its Gff file name, and number of low- and intermediate frequency genes found on the contig. 
 
 # Post processing
 This highly depends on the question you are asking your data. Some general ideas, tips, and tricks for [downstream analyses](https://github.com/milnus/Corekaburra/wiki/Down-stream-analyses) have been collated in this wiki. If you find new things to look at, or ways of doing things [let us know](https://github.com/milnus/Corekaburra/issues) and we will look at incorporating them here. 
