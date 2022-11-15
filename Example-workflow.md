@@ -3,7 +3,7 @@ This is a short tutorial/walk-through guide on producing a small pan-genome and 
 
 ## Genomes used
 For this simples example we use four genomes of *Streptococcus pyogenes*. ``5448.gff``, ```NCTC8198.gff```, and ```SF370.gff``` are all reference genomes for the lineage of *S. pyogenes* called *emm1*. ```H293.gff``` is a reference for the *emm12* lineage.  
-The genomes used can be found [here](https://github.com/milnus/corekaburra/Example_workflow/Input_Gff_files), and should be downloaded if you want to follow this example.  
+The genomes used can be found [here](https://github.com/milnus/Corekaburra/tree/main/Example_workflow/Input_Gff_files), and should be downloaded if you want to follow this example.  
   
 Navigate to the folder in which you have downloaded the folder holding the Gff files.
 Let us inspect the folder:  
